@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "937116989853",
+    "project_id": "un-chart",
+    "storage_bucket": "un-chart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937116989853:android:a1b8d73d38eb3ac3139774",
+        "android_client_info": {
+          "package_name": "com.example.catapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz7wFNn0RbPMwo2a7T7UOIfQX9W-U1bB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
